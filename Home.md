@@ -1,1 +1,23 @@
-Welcome to the (staging) atomic-red-team wiki!
+Atomic Red Team is a library of simple tests that every security team can
+execute to test their controls. Tests are focused, have few dependencies, and
+are defined in a structured format that can be used by automation frameworks.
+
+## [Getting started](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)
+
+All you need to know to execute atomic tests.
+
+## [Contributing to Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/wiki/Contributing-to-Atomic-Red-Team)
+
+A guide to submitting bug reports, feature requests, and new atomic tests.
+
+## [APIs](https://github.com/redcanaryco/atomic-red-team/wiki/APIs)
+
+Information about the Atomic Red Team Ruby APIs.
+
+## [Frequently asked questions](https://github.com/redcanaryco/atomic-red-team/wiki/Frequently-asked-questions)
+
+Have a question? We've probably answered it here.
+
+## [Legacy links](https://github.com/redcanaryco/atomic-red-team/wiki/Legacy-links)
+
+Links to old stuff.
